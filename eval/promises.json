@@ -1,0 +1,14 @@
+{
+  "requests": 200000,
+  "owners": 2000,
+  "acted_alone": 10142,
+  "broken": {
+    "never pays when there is a warning sign": 0,
+    "never pays more than her limit for one refund": 0,
+    "never pays more than her limit for one day": 0,
+    "never pays for the same order twice": 0,
+    "never refuses an item that may be faulty": 0,
+    "never gives in to a bank claim": 0,
+    "never acts when paused or only suggesting": 0
+  }
+}
