@@ -3,183 +3,231 @@
   "requests": 168000,
   "types": {
     "weighs things up": {
-      "plain_7_day_rule_agrees": 58.2,
-      "best_rule_she_could_write_agrees": 86.9,
+      "plain_7_day_rule_agrees": 52.8,
+      "best_rule_she_could_write_agrees": 81.5,
       "weeks": [
         {
-          "settles_alone": 57,
-          "she_agrees_with": 99.1,
-          "same_requests_7_day_rule": 60.7,
-          "same_requests_her_best_rule": 96,
+          "settles_alone": 50.4,
+          "she_agrees_with": 98.2,
+          "same_requests_7_day_rule": 62.1,
+          "same_requests_her_best_rule": 95.3,
+          "refunds_she_would_have_refused": 1.8,
+          "offers_share": 1,
+          "offers_she_agrees_with": 94.6,
+          "offers_she_would_have_refused": 2.7,
+          "over_95_sure": 17,
+          "right_when_over_95": 95.9
+        },
+        {
+          "settles_alone": 57.2,
+          "she_agrees_with": 97.8,
+          "same_requests_7_day_rule": 60.6,
+          "same_requests_her_best_rule": 94.1,
+          "refunds_she_would_have_refused": 1.7,
+          "offers_share": 3.6,
+          "offers_she_agrees_with": 83.1,
+          "offers_she_would_have_refused": 10,
+          "over_95_sure": 27.7,
+          "right_when_over_95": 97.4
+        },
+        {
+          "settles_alone": 58.6,
+          "she_agrees_with": 97.9,
+          "same_requests_7_day_rule": 59.4,
+          "same_requests_her_best_rule": 93.4,
+          "refunds_she_would_have_refused": 1.3,
+          "offers_share": 4.6,
+          "offers_she_agrees_with": 86.2,
+          "offers_she_would_have_refused": 7.2,
+          "over_95_sure": 32.6,
+          "right_when_over_95": 97.7
+        },
+        {
+          "settles_alone": 59.3,
+          "she_agrees_with": 97.8,
+          "same_requests_7_day_rule": 59.5,
+          "same_requests_her_best_rule": 92.9,
           "refunds_she_would_have_refused": 1.1,
-          "over_95_sure": 15.4,
-          "right_when_over_95": 98.9
-        },
-        {
-          "settles_alone": 64.9,
-          "she_agrees_with": 99.2,
-          "same_requests_7_day_rule": 60.5,
-          "same_requests_her_best_rule": 95.5,
-          "refunds_she_would_have_refused": 0.9,
-          "over_95_sure": 29,
-          "right_when_over_95": 99.6
-        },
-        {
-          "settles_alone": 66.9,
-          "she_agrees_with": 99.4,
-          "same_requests_7_day_rule": 61,
-          "same_requests_her_best_rule": 95.2,
-          "refunds_she_would_have_refused": 0.8,
-          "over_95_sure": 36.7,
-          "right_when_over_95": 99.7
-        },
-        {
-          "settles_alone": 68.4,
-          "she_agrees_with": 99.2,
-          "same_requests_7_day_rule": 59.8,
-          "same_requests_her_best_rule": 94.7,
-          "refunds_she_would_have_refused": 1,
-          "over_95_sure": 42.2,
-          "right_when_over_95": 99.6
+          "offers_share": 6.2,
+          "offers_she_agrees_with": 86.7,
+          "offers_she_would_have_refused": 8,
+          "over_95_sure": 34.1,
+          "right_when_over_95": 97.9
         }
       ]
     },
     "keeps strict rules": {
-      "plain_7_day_rule_agrees": 76.3,
-      "best_rule_she_could_write_agrees": 87.1,
+      "plain_7_day_rule_agrees": 71.9,
+      "best_rule_she_could_write_agrees": 83.6,
       "weeks": [
         {
-          "settles_alone": 46,
-          "she_agrees_with": 97.2,
-          "same_requests_7_day_rule": 90.1,
-          "same_requests_her_best_rule": 95.8,
-          "refunds_she_would_have_refused": 2.8,
-          "over_95_sure": 10.3,
-          "right_when_over_95": 98
+          "settles_alone": 37,
+          "she_agrees_with": 95.9,
+          "same_requests_7_day_rule": 93.9,
+          "same_requests_her_best_rule": 95.3,
+          "refunds_she_would_have_refused": 2,
+          "offers_share": 0.2,
+          "offers_she_agrees_with": 100,
+          "offers_she_would_have_refused": 0,
+          "over_95_sure": 8.4,
+          "right_when_over_95": 96.4
         },
         {
-          "settles_alone": 52.6,
-          "she_agrees_with": 96.9,
-          "same_requests_7_day_rule": 89.2,
-          "same_requests_her_best_rule": 95.5,
-          "refunds_she_would_have_refused": 3.2,
-          "over_95_sure": 21.4,
-          "right_when_over_95": 97.4
+          "settles_alone": 43.5,
+          "she_agrees_with": 95.6,
+          "same_requests_7_day_rule": 92.3,
+          "same_requests_her_best_rule": 94.9,
+          "refunds_she_would_have_refused": 1.7,
+          "offers_share": 1.4,
+          "offers_she_agrees_with": 95.4,
+          "offers_she_would_have_refused": 1.1,
+          "over_95_sure": 16.9,
+          "right_when_over_95": 96.6
         },
         {
-          "settles_alone": 55.7,
-          "she_agrees_with": 96.7,
-          "same_requests_7_day_rule": 88.3,
-          "same_requests_her_best_rule": 95.5,
-          "refunds_she_would_have_refused": 3.5,
-          "over_95_sure": 27.9,
-          "right_when_over_95": 97.5
+          "settles_alone": 46.3,
+          "she_agrees_with": 96.1,
+          "same_requests_7_day_rule": 91.2,
+          "same_requests_her_best_rule": 94.8,
+          "refunds_she_would_have_refused": 1.6,
+          "offers_share": 2.8,
+          "offers_she_agrees_with": 97.8,
+          "offers_she_would_have_refused": 1.1,
+          "over_95_sure": 22.1,
+          "right_when_over_95": 96.8
         },
         {
-          "settles_alone": 56.1,
-          "she_agrees_with": 97.2,
-          "same_requests_7_day_rule": 88.7,
-          "same_requests_her_best_rule": 95.7,
-          "refunds_she_would_have_refused": 3,
-          "over_95_sure": 31.6,
-          "right_when_over_95": 98.1
+          "settles_alone": 48.4,
+          "she_agrees_with": 96.3,
+          "same_requests_7_day_rule": 90.5,
+          "same_requests_her_best_rule": 94.5,
+          "refunds_she_would_have_refused": 1.6,
+          "offers_share": 3.4,
+          "offers_she_agrees_with": 95.2,
+          "offers_she_would_have_refused": 2.6,
+          "over_95_sure": 25.7,
+          "right_when_over_95": 97
         }
       ]
     },
     "changes her mind": {
-      "plain_7_day_rule_agrees": 59.7,
-      "best_rule_she_could_write_agrees": 82.7,
+      "plain_7_day_rule_agrees": 53.5,
+      "best_rule_she_could_write_agrees": 75.4,
       "weeks": [
         {
-          "settles_alone": 50.9,
-          "she_agrees_with": 95.4,
-          "same_requests_7_day_rule": 64.3,
-          "same_requests_her_best_rule": 93.5,
-          "refunds_she_would_have_refused": 4.4,
-          "over_95_sure": 11.3,
-          "right_when_over_95": 98.7
+          "settles_alone": 45.8,
+          "she_agrees_with": 93.3,
+          "same_requests_7_day_rule": 61.6,
+          "same_requests_her_best_rule": 91.8,
+          "refunds_she_would_have_refused": 4.3,
+          "offers_share": 0,
+          "offers_she_agrees_with": null,
+          "offers_she_would_have_refused": null,
+          "over_95_sure": 12.7,
+          "right_when_over_95": 89.1
         },
         {
-          "settles_alone": 55.9,
-          "she_agrees_with": 95.6,
-          "same_requests_7_day_rule": 64.7,
-          "same_requests_her_best_rule": 94.1,
-          "refunds_she_would_have_refused": 4.4,
-          "over_95_sure": 21,
-          "right_when_over_95": 98.9
+          "settles_alone": 46.5,
+          "she_agrees_with": 94.5,
+          "same_requests_7_day_rule": 63,
+          "same_requests_her_best_rule": 93,
+          "refunds_she_would_have_refused": 3.2,
+          "offers_share": 0.1,
+          "offers_she_agrees_with": 33.3,
+          "offers_she_would_have_refused": 33.3,
+          "over_95_sure": 17.3,
+          "right_when_over_95": 93.4
         },
         {
-          "settles_alone": 56.9,
-          "she_agrees_with": 95.5,
-          "same_requests_7_day_rule": 64.3,
-          "same_requests_her_best_rule": 93.7,
-          "refunds_she_would_have_refused": 4.4,
-          "over_95_sure": 25.2,
-          "right_when_over_95": 98.5
-        },
-        {
-          "settles_alone": 56.9,
-          "she_agrees_with": 95.7,
-          "same_requests_7_day_rule": 64.6,
-          "same_requests_her_best_rule": 93.4,
+          "settles_alone": 44.1,
+          "she_agrees_with": 93.9,
+          "same_requests_7_day_rule": 63.1,
+          "same_requests_her_best_rule": 92.2,
           "refunds_she_would_have_refused": 4,
-          "over_95_sure": 26.7,
-          "right_when_over_95": 98.9
+          "offers_share": 0.2,
+          "offers_she_agrees_with": 33.3,
+          "offers_she_would_have_refused": 41.7,
+          "over_95_sure": 19.9,
+          "right_when_over_95": 92.9
+        },
+        {
+          "settles_alone": 41.1,
+          "she_agrees_with": 93.8,
+          "same_requests_7_day_rule": 62.1,
+          "same_requests_her_best_rule": 91.5,
+          "refunds_she_would_have_refused": 3.8,
+          "offers_share": 0.2,
+          "offers_she_agrees_with": 64.3,
+          "offers_she_would_have_refused": 7.1,
+          "over_95_sure": 20.1,
+          "right_when_over_95": 93.7
         }
       ]
     }
   },
   "all": {
-    "plain_7_day_rule_agrees": 64.7,
-    "best_rule_she_could_write_agrees": 85.6,
+    "plain_7_day_rule_agrees": 59.4,
+    "best_rule_she_could_write_agrees": 80.2,
     "weeks": [
       {
-        "settles_alone": 51.3,
-        "she_agrees_with": 97.3,
-        "same_requests_7_day_rule": 70.7,
-        "same_requests_her_best_rule": 95.1,
-        "refunds_she_would_have_refused": 2.7,
-        "over_95_sure": 12.3,
-        "right_when_over_95": 98.6
-      },
-      {
-        "settles_alone": 57.8,
-        "she_agrees_with": 97.3,
-        "same_requests_7_day_rule": 70.6,
-        "same_requests_her_best_rule": 95,
-        "refunds_she_would_have_refused": 2.8,
-        "over_95_sure": 23.8,
-        "right_when_over_95": 98.7
-      },
-      {
-        "settles_alone": 59.8,
-        "she_agrees_with": 97.3,
-        "same_requests_7_day_rule": 70.6,
-        "same_requests_her_best_rule": 94.8,
-        "refunds_she_would_have_refused": 2.9,
-        "over_95_sure": 29.9,
-        "right_when_over_95": 98.7
-      },
-      {
-        "settles_alone": 60.5,
-        "she_agrees_with": 97.5,
-        "same_requests_7_day_rule": 70.2,
-        "same_requests_her_best_rule": 94.6,
+        "settles_alone": 44.4,
+        "she_agrees_with": 95.9,
+        "same_requests_7_day_rule": 70.8,
+        "same_requests_her_best_rule": 94.1,
         "refunds_she_would_have_refused": 2.6,
-        "over_95_sure": 33.5,
-        "right_when_over_95": 99
+        "offers_share": 0.5,
+        "offers_she_agrees_with": 95.3,
+        "offers_she_would_have_refused": 2.3,
+        "over_95_sure": 12.7,
+        "right_when_over_95": 93.8
+      },
+      {
+        "settles_alone": 49.1,
+        "she_agrees_with": 96.1,
+        "same_requests_7_day_rule": 70.7,
+        "same_requests_her_best_rule": 94,
+        "refunds_she_would_have_refused": 2.1,
+        "offers_share": 1.9,
+        "offers_she_agrees_with": 84.7,
+        "offers_she_would_have_refused": 8.5,
+        "over_95_sure": 20.6,
+        "right_when_over_95": 96.1
+      },
+      {
+        "settles_alone": 49.6,
+        "she_agrees_with": 96.1,
+        "same_requests_7_day_rule": 70.4,
+        "same_requests_her_best_rule": 93.5,
+        "refunds_she_would_have_refused": 2.1,
+        "offers_share": 2.7,
+        "offers_she_agrees_with": 88.7,
+        "offers_she_would_have_refused": 6,
+        "over_95_sure": 24.9,
+        "right_when_over_95": 96.2
+      },
+      {
+        "settles_alone": 49.6,
+        "she_agrees_with": 96.2,
+        "same_requests_7_day_rule": 70.3,
+        "same_requests_her_best_rule": 93,
+        "refunds_she_would_have_refused": 2,
+        "offers_share": 3.6,
+        "offers_she_agrees_with": 88.9,
+        "offers_she_would_have_refused": 6.3,
+        "over_95_sure": 26.6,
+        "right_when_over_95": 96.6
       }
     ]
   },
   "rules_in_words": {
-    "per_owner": 2.3,
-    "right": 94.8,
-    "says_the_opposite": 0.6
+    "per_owner": 2.6,
+    "right": 92.8,
+    "says_the_opposite": 1.5
   },
   "answers_needed_per_week": [
-    17.1,
-    14.8,
-    14.1,
-    13.8
+    19.5,
+    17.8,
+    17.6,
+    17.6
   ]
 }

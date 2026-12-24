@@ -1,14 +1,21 @@
 {
   "requests": 200000,
   "owners": 2000,
-  "acted_alone": 10142,
+  "acted_alone": 7816,
+  "offers": 224,
+  "asked_first": 13798,
   "broken": {
     "never pays when there is a warning sign": 0,
     "never pays more than her limit for one refund": 0,
     "never pays more than her limit for one day": 0,
     "never pays for the same order twice": 0,
-    "never refuses an item that may be faulty": 0,
+    "never refuses an item that may be faulty, or that came late": 0,
     "never gives in to a bank claim": 0,
-    "never acts when paused or only suggesting": 0
+    "never acts when paused or only suggesting": 0,
+    "never makes an offer when there is a warning sign": 0,
+    "never offers something that is out of stock": 0,
+    "never makes an offer it cannot keep (cash or old payments)": 0,
+    "never writes to a customer on its own when something looks suspicious": 0,
+    "never pays before the item is back, when nothing is wrong with it": 0
   }
 }
